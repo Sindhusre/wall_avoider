@@ -10,14 +10,14 @@ class Controller : public rclcpp::Node {
 public:
   Controller() : Node("wallavoider") {
     publisher_ = this->create_publisher<geometry_msgs::msg::Twist>("/turtle1/cmd_vel", 10);
-    subscriber_ = this->create_Subscription<turtlesim::msg::Pose>(
+    subscriber_ = this->create_subscription<turtlesim_msgs::msg::Pose>(
       "/turtle1/pose", 10,
-      [this](const turtlesim::msg::Pose & msg) {
+      [this](const turtlesim_msgs::msg::Pose & msg) {
         this->pose_callback(msg);
       });
   }
 
-  void pose_callback(const turtlesim::msg::Pose & msg) {
+  void pose_callback(const turtlesim_msgs::msg::Pose & msg) {
     auto cmd = geometry_msgs::msg::Twist();
 
     if (msg.x > 0 && msg.x < 11) {
@@ -39,7 +39,7 @@ public:
 
   private:
   rclcpp::Publisher<geometry_msgs::msg::Twist>::SharedPtr publisher_;
-  rclcpp::Subscriber<turtlesim::msg::Pose>::SharedPtr subscriber_;
+  rclcpp::Subscription<turtlesim_msgs::msg::Pose>::SharedPtr subscriber_;
 
 };
 int main(int argc,char *argv[]){
