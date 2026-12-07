@@ -28,9 +28,9 @@ public:
       cmd.linear.x = 0.0;
 
       if (msg.theta < 0.0) {
-        cmd.angular.z = 1.5708;   // Turn anti-clockwise (+90 deg in rad/s)
+        cmd.angular.z = 1.5708;   //anti-clockwise (+90 deg in rad/s)
       } else {
-        cmd.angular.z = -1.5708;  // Turn clockwise (-90 deg in rad/s)
+        cmd.angular.z = -1.5708;  //clockwise (-90 deg in rad/s)
       }
     }
 
