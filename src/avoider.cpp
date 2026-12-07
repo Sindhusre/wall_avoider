@@ -3,8 +3,8 @@
 #include<string>
 #include "rclcpp/rclcpp.hpp"
 #include "geometry_msgs/msg/twist.hpp"
-#include "/opt/ros/lyrical/include/turtlesim_msgs/turtlesim_msgs/msg/pose.hpp
-"
+#include "turtlesim_msgs/msg/pose.hpp"
+
 
 class Controller : public rclcpp::Node {
 public:
