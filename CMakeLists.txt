@@ -15,7 +15,7 @@ add_executable(wallavoider src/avoider.cpp)
 target_link_libraries(wallavoider PUBLIC
    rclcpp::rclcpp
    ${geometry_msgs_TARGETS}
-  ${turtlesim_TARGETS}
+  ${turtlesim_msgs_TARGETS}
 )
 install(TARGETS wallavoider 
            DESTINATION lib/${PROJECT_NAME})
