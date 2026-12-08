@@ -20,36 +20,35 @@ public:
   void pose_callback(const turtlesim_msgs::msg::Pose & msg) {
     auto cmd = geometry_msgs::msg::Twist();
     
-    if (msg.x > 0 && msg.x < 11 && msg.y > 0 && msg.y < 11) {
+    if (msg.x > 0.5 && msg.x < 10.8 && msg.y > 0.5 && msg.y < 10.8) {
        
         cmd.linear.x = 1.5;
       
-    } else {
-       while(std::chrono::steady_clock ::now()<deadline){
-        cmd.linear.x=-1.5;
-       }
-      
-     // i have to add teh chrono function here for oen second 
+    } else{
     
-      if (msg.theta <= 0.0) {
-        
-        cmd.angular.z = 1.5708;
-        
-           //anti-clockwise (+90 deg in rad/s)
-      } else {
-        cmd.angular.z = -1.5708;  //clockwise (-90 deg in rad/s)
-        
-      }
       
+      
+      cmd.linear.x=1.5;
+      cmd.angular.z=1.5;
+      
+    
     }
+
+
+    
+       
+      
+    
        
     publisher_->publish(cmd);
+    //std::this_thread::sleep_for(std::chrono::seconds(1));
   }
 
   private:
   rclcpp::Publisher<geometry_msgs::msg::Twist>::SharedPtr publisher_;
   rclcpp::Subscription<turtlesim_msgs::msg::Pose>::SharedPtr subscriber_;
-  auto deadline=std::chrono::steady_clock::now()+2s;
+  std::chrono::steady_clock::time_point deadline=std::chrono::steady_clock::now()+std::chrono::seconds(2);
+  std::chrono::steady_clock::time_point now = std::chrono::steady_clock::now();
 
 };
 int main(int argc,char *argv[]){
