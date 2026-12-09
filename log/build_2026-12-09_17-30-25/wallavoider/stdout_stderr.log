@@ -1,0 +1,11 @@
+[ 50%] [32mBuilding CXX object CMakeFiles/wallavoider.dir/src/avoider.cpp.o[0m
+[01m[K/home/sindhu/sindhu_ws/src/wallavoider/src/avoider.cpp:[m[K In member function ‘[01m[Kvoid Controller::[01;32m[Kpose_callback[m[K(const turtlesim_msgs::msg::Pose&)[m[K’:
+[01m[K/home/sindhu/sindhu_ws/src/wallavoider/src/avoider.cpp:29:25:[m[K [01;31m[Kerror: [m[K‘[01m[Kgen[m[K’ was not declared in this scope
+   29 |       cmd.linear.x=dist([01;31m[Kgen[m[K);
+      |                         [01;31m[K^~~[m[K
+[01m[K/home/sindhu/sindhu_ws/src/wallavoider/src/avoider.cpp:29:20:[m[K [01;31m[Kerror: [m[K‘[01m[Kdist[m[K’ was not declared in this scope
+   29 |       cmd.linear.x=[01;31m[Kdist[m[K(gen);
+      |                    [01;31m[K^~~~[m[K
+gmake[2]: *** [CMakeFiles/wallavoider.dir/build.make:79: CMakeFiles/wallavoider.dir/src/avoider.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:153: CMakeFiles/wallavoider.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

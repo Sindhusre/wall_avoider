@@ -1,0 +1,22 @@
+[ 50%] [32mBuilding CXX object CMakeFiles/wallavoider.dir/src/avoider.cpp.o[0m
+[100%] [1m[32mLinking CXX executable wallavoider[0m
+[100%] Built target wallavoider
+-- Install configuration: ""
+-- Installing: /home/sindhu/sindhu_ws/src/wallavoider/install/wallavoider/lib/wallavoider/wallavoider
+-- Set non-toolchain portion of runtime path of "/home/sindhu/sindhu_ws/src/wallavoider/install/wallavoider/lib/wallavoider/wallavoider" to ""
+-- Installing: /home/sindhu/sindhu_ws/src/wallavoider/install/wallavoider/share/ament_index/resource_index/package_run_dependencies/wallavoider
+-- Installing: /home/sindhu/sindhu_ws/src/wallavoider/install/wallavoider/share/ament_index/resource_index/parent_prefix_path/wallavoider
+-- Installing: /home/sindhu/sindhu_ws/src/wallavoider/install/wallavoider/share/wallavoider/environment/ament_prefix_path.sh
+-- Installing: /home/sindhu/sindhu_ws/src/wallavoider/install/wallavoider/share/wallavoider/environment/ament_prefix_path.dsv
+-- Installing: /home/sindhu/sindhu_ws/src/wallavoider/install/wallavoider/share/wallavoider/environment/path.sh
+-- Installing: /home/sindhu/sindhu_ws/src/wallavoider/install/wallavoider/share/wallavoider/environment/path.dsv
+-- Installing: /home/sindhu/sindhu_ws/src/wallavoider/install/wallavoider/share/wallavoider/local_setup.bash
+-- Installing: /home/sindhu/sindhu_ws/src/wallavoider/install/wallavoider/share/wallavoider/local_setup.fish
+-- Installing: /home/sindhu/sindhu_ws/src/wallavoider/install/wallavoider/share/wallavoider/local_setup.sh
+-- Installing: /home/sindhu/sindhu_ws/src/wallavoider/install/wallavoider/share/wallavoider/local_setup.zsh
+-- Installing: /home/sindhu/sindhu_ws/src/wallavoider/install/wallavoider/share/wallavoider/local_setup.dsv
+-- Installing: /home/sindhu/sindhu_ws/src/wallavoider/install/wallavoider/share/wallavoider/package.dsv
+-- Installing: /home/sindhu/sindhu_ws/src/wallavoider/install/wallavoider/share/ament_index/resource_index/packages/wallavoider
+-- Installing: /home/sindhu/sindhu_ws/src/wallavoider/install/wallavoider/share/wallavoider/cmake/wallavoiderConfig.cmake
+-- Installing: /home/sindhu/sindhu_ws/src/wallavoider/install/wallavoider/share/wallavoider/cmake/wallavoiderConfig-version.cmake
+-- Installing: /home/sindhu/sindhu_ws/src/wallavoider/install/wallavoider/share/wallavoider/package.xml

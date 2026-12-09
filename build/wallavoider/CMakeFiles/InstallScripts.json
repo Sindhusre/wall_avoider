@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/sindhu/sindhu_ws/src/wallavoider/build/wallavoider/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

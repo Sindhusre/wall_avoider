@@ -1,0 +1,2 @@
+Invoking command in '/home/sindhu/sindhu_ws/src/wallavoider/build/wallavoider': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/lyrical DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/sindhu/sindhu_ws/src/wallavoider/build/wallavoider -- -j16 -l16
+Invoked command in '/home/sindhu/sindhu_ws/src/wallavoider/build/wallavoider' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/lyrical DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/sindhu/sindhu_ws/src/wallavoider/build/wallavoider -- -j16 -l16

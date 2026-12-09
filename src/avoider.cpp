@@ -1,12 +1,15 @@
 #include<chrono>
 #include<memory>
 #include<string>
+#include<random>
 #include "rclcpp/rclcpp.hpp"
 #include "geometry_msgs/msg/twist.hpp"
 #include "/opt/ros/lyrical/include/turtlesim_msgs/turtlesim_msgs/msg/pose.hpp"
+class generating {
 
+};
 
-class Controller : public rclcpp::Node {
+class Controller : public rclcpp::Node{
 public:
   Controller() : Node("wallavoider") {
     publisher_ = this->create_publisher<geometry_msgs::msg::Twist>("/turtle1/cmd_vel", 10);
@@ -15,21 +18,30 @@ public:
       [this](const turtlesim_msgs::msg::Pose & msg) {
         this->pose_callback(msg);
       });
+    
+    
   }
 
   void pose_callback(const turtlesim_msgs::msg::Pose & msg) {
     auto cmd = geometry_msgs::msg::Twist();
-    
+    std::random_device random;
+    std::mt19937 gen(random());
+    std::uniform_int_distribution<int>dist(-2,2);
     if (msg.x > 0.5 && msg.x < 10.8 && msg.y > 0.5 && msg.y < 10.8) {
-       
-        cmd.linear.x = 1.5;
+
+      
+      cmd.linear.x=dist(gen);
+      cmd.angular.z=dist(gen);
+       std::cout <<cmd.linear.x<<","<<cmd.angular.z<<std::endl;
+        
+        
       
     } else{
     
       
       
       cmd.linear.x=1.5;
-      cmd.angular.z=1.5;
+      cmd.angular.z=dist(gen);
       
     
     }

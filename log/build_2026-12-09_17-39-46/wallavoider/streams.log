@@ -1,0 +1,26 @@
+[0.015s] Invoking command in '/home/sindhu/sindhu_ws/src/wallavoider/build/wallavoider': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/lyrical DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/sindhu/sindhu_ws/src/wallavoider/build/wallavoider -- -j16 -l16
+[0.083s] [ 50%] [32mBuilding CXX object CMakeFiles/wallavoider.dir/src/avoider.cpp.o[0m
+[5.988s] [100%] [1m[32mLinking CXX executable wallavoider[0m
+[6.264s] [100%] Built target wallavoider
+[6.274s] Invoked command in '/home/sindhu/sindhu_ws/src/wallavoider/build/wallavoider' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/lyrical DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/sindhu/sindhu_ws/src/wallavoider/build/wallavoider -- -j16 -l16
+[6.285s] Invoking command in '/home/sindhu/sindhu_ws/src/wallavoider/build/wallavoider': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/lyrical DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/sindhu/sindhu_ws/src/wallavoider/build/wallavoider
+[6.294s] -- Install configuration: ""
+[6.294s] -- Installing: /home/sindhu/sindhu_ws/src/wallavoider/install/wallavoider/lib/wallavoider/wallavoider
+[6.301s] -- Set non-toolchain portion of runtime path of "/home/sindhu/sindhu_ws/src/wallavoider/install/wallavoider/lib/wallavoider/wallavoider" to ""
+[6.301s] -- Up-to-date: /home/sindhu/sindhu_ws/src/wallavoider/install/wallavoider/share/ament_index/resource_index/package_run_dependencies/wallavoider
+[6.301s] -- Up-to-date: /home/sindhu/sindhu_ws/src/wallavoider/install/wallavoider/share/ament_index/resource_index/parent_prefix_path/wallavoider
+[6.301s] -- Up-to-date: /home/sindhu/sindhu_ws/src/wallavoider/install/wallavoider/share/wallavoider/environment/ament_prefix_path.sh
+[6.301s] -- Up-to-date: /home/sindhu/sindhu_ws/src/wallavoider/install/wallavoider/share/wallavoider/environment/ament_prefix_path.dsv
+[6.301s] -- Up-to-date: /home/sindhu/sindhu_ws/src/wallavoider/install/wallavoider/share/wallavoider/environment/path.sh
+[6.301s] -- Up-to-date: /home/sindhu/sindhu_ws/src/wallavoider/install/wallavoider/share/wallavoider/environment/path.dsv
+[6.301s] -- Up-to-date: /home/sindhu/sindhu_ws/src/wallavoider/install/wallavoider/share/wallavoider/local_setup.bash
+[6.301s] -- Up-to-date: /home/sindhu/sindhu_ws/src/wallavoider/install/wallavoider/share/wallavoider/local_setup.fish
+[6.301s] -- Up-to-date: /home/sindhu/sindhu_ws/src/wallavoider/install/wallavoider/share/wallavoider/local_setup.sh
+[6.301s] -- Up-to-date: /home/sindhu/sindhu_ws/src/wallavoider/install/wallavoider/share/wallavoider/local_setup.zsh
+[6.301s] -- Up-to-date: /home/sindhu/sindhu_ws/src/wallavoider/install/wallavoider/share/wallavoider/local_setup.dsv
+[6.301s] -- Installing: /home/sindhu/sindhu_ws/src/wallavoider/install/wallavoider/share/wallavoider/package.dsv
+[6.301s] -- Up-to-date: /home/sindhu/sindhu_ws/src/wallavoider/install/wallavoider/share/ament_index/resource_index/packages/wallavoider
+[6.301s] -- Up-to-date: /home/sindhu/sindhu_ws/src/wallavoider/install/wallavoider/share/wallavoider/cmake/wallavoiderConfig.cmake
+[6.301s] -- Up-to-date: /home/sindhu/sindhu_ws/src/wallavoider/install/wallavoider/share/wallavoider/cmake/wallavoiderConfig-version.cmake
+[6.301s] -- Up-to-date: /home/sindhu/sindhu_ws/src/wallavoider/install/wallavoider/share/wallavoider/package.xml
+[6.303s] Invoked command in '/home/sindhu/sindhu_ws/src/wallavoider/build/wallavoider' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/lyrical DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/sindhu/sindhu_ws/src/wallavoider/build/wallavoider

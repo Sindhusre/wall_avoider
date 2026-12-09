@@ -1,0 +1,5 @@
+source;share/wallavoider/local_setup.bash
+source;share/wallavoider/local_setup.dsv
+source;share/wallavoider/local_setup.fish
+source;share/wallavoider/local_setup.sh
+source;share/wallavoider/local_setup.zsh

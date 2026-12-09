@@ -1,0 +1,8 @@
+source;share/wallavoider/hook/cmake_prefix_path.ps1
+source;share/wallavoider/hook/cmake_prefix_path.dsv
+source;share/wallavoider/hook/cmake_prefix_path.sh
+source;share/wallavoider/local_setup.bash
+source;share/wallavoider/local_setup.dsv
+source;share/wallavoider/local_setup.ps1
+source;share/wallavoider/local_setup.sh
+source;share/wallavoider/local_setup.zsh

@@ -1,0 +1,18 @@
+[01m[K/home/sindhu/sindhu_ws/src/wallavoider/src/avoider.cpp:[m[K In constructor ‘[01m[KController::[01;32m[KController[m[K()[m[K’:
+[01m[K/home/sindhu/sindhu_ws/src/wallavoider/src/avoider.cpp:21:10:[m[K [01;31m[Kerror: [m[K‘[01m[Kuniform_real_distributaiton[m[K’ is not a member of ‘[01m[Kstd[m[K’; did you mean ‘[01m[Kuniform_real_distribution[m[K’?
+   21 |     std::[01;31m[Kuniform_real_distributaiton[m[K<double>dist(-2,2);
+      |          [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+      |          [32m[Kuniform_real_distribution[m[K
+[01m[K/home/sindhu/sindhu_ws/src/wallavoider/src/avoider.cpp:21:38:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[Kdouble[m[K’
+   21 |     std::uniform_real_distributaiton<[01;31m[Kdouble[m[K>dist(-2,2);
+      |                                      [01;31m[K^~~~~~[m[K
+[01m[K/home/sindhu/sindhu_ws/src/wallavoider/src/avoider.cpp:[m[K In member function ‘[01m[Kvoid Controller::[01;32m[Kpose_callback[m[K(const turtlesim_msgs::msg::Pose&)[m[K’:
+[01m[K/home/sindhu/sindhu_ws/src/wallavoider/src/avoider.cpp:29:25:[m[K [01;31m[Kerror: [m[K‘[01m[Kgen[m[K’ was not declared in this scope
+   29 |       cmd.linear.x=dist([01;31m[Kgen[m[K);
+      |                         [01;31m[K^~~[m[K
+[01m[K/home/sindhu/sindhu_ws/src/wallavoider/src/avoider.cpp:29:20:[m[K [01;31m[Kerror: [m[K‘[01m[Kdist[m[K’ was not declared in this scope
+   29 |       cmd.linear.x=[01;31m[Kdist[m[K(gen);
+      |                    [01;31m[K^~~~[m[K
+gmake[2]: *** [CMakeFiles/wallavoider.dir/build.make:79: CMakeFiles/wallavoider.dir/src/avoider.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:153: CMakeFiles/wallavoider.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

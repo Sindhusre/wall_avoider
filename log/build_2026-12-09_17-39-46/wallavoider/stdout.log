@@ -1,0 +1,22 @@
+[ 50%] [32mBuilding CXX object CMakeFiles/wallavoider.dir/src/avoider.cpp.o[0m
+[100%] [1m[32mLinking CXX executable wallavoider[0m
+[100%] Built target wallavoider
+-- Install configuration: ""
+-- Installing: /home/sindhu/sindhu_ws/src/wallavoider/install/wallavoider/lib/wallavoider/wallavoider
+-- Set non-toolchain portion of runtime path of "/home/sindhu/sindhu_ws/src/wallavoider/install/wallavoider/lib/wallavoider/wallavoider" to ""
+-- Up-to-date: /home/sindhu/sindhu_ws/src/wallavoider/install/wallavoider/share/ament_index/resource_index/package_run_dependencies/wallavoider
+-- Up-to-date: /home/sindhu/sindhu_ws/src/wallavoider/install/wallavoider/share/ament_index/resource_index/parent_prefix_path/wallavoider
+-- Up-to-date: /home/sindhu/sindhu_ws/src/wallavoider/install/wallavoider/share/wallavoider/environment/ament_prefix_path.sh
+-- Up-to-date: /home/sindhu/sindhu_ws/src/wallavoider/install/wallavoider/share/wallavoider/environment/ament_prefix_path.dsv
+-- Up-to-date: /home/sindhu/sindhu_ws/src/wallavoider/install/wallavoider/share/wallavoider/environment/path.sh
+-- Up-to-date: /home/sindhu/sindhu_ws/src/wallavoider/install/wallavoider/share/wallavoider/environment/path.dsv
+-- Up-to-date: /home/sindhu/sindhu_ws/src/wallavoider/install/wallavoider/share/wallavoider/local_setup.bash
+-- Up-to-date: /home/sindhu/sindhu_ws/src/wallavoider/install/wallavoider/share/wallavoider/local_setup.fish
+-- Up-to-date: /home/sindhu/sindhu_ws/src/wallavoider/install/wallavoider/share/wallavoider/local_setup.sh
+-- Up-to-date: /home/sindhu/sindhu_ws/src/wallavoider/install/wallavoider/share/wallavoider/local_setup.zsh
+-- Up-to-date: /home/sindhu/sindhu_ws/src/wallavoider/install/wallavoider/share/wallavoider/local_setup.dsv
+-- Installing: /home/sindhu/sindhu_ws/src/wallavoider/install/wallavoider/share/wallavoider/package.dsv
+-- Up-to-date: /home/sindhu/sindhu_ws/src/wallavoider/install/wallavoider/share/ament_index/resource_index/packages/wallavoider
+-- Up-to-date: /home/sindhu/sindhu_ws/src/wallavoider/install/wallavoider/share/wallavoider/cmake/wallavoiderConfig.cmake
+-- Up-to-date: /home/sindhu/sindhu_ws/src/wallavoider/install/wallavoider/share/wallavoider/cmake/wallavoiderConfig-version.cmake
+-- Up-to-date: /home/sindhu/sindhu_ws/src/wallavoider/install/wallavoider/share/wallavoider/package.xml

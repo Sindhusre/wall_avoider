@@ -1,0 +1,13 @@
+[0.014s] Invoking command in '/home/sindhu/sindhu_ws/src/wallavoider/build/wallavoider': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/lyrical DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/sindhu/sindhu_ws/src/wallavoider/build/wallavoider -- -j16 -l16
+[0.077s] [ 50%] [32mBuilding CXX object CMakeFiles/wallavoider.dir/src/avoider.cpp.o[0m
+[1.661s] [01m[K/home/sindhu/sindhu_ws/src/wallavoider/src/avoider.cpp:[m[K In member function ‘[01m[Kvoid Controller::[01;32m[Kpose_callback[m[K(const turtlesim_msgs::msg::Pose&)[m[K’:
+[1.661s] [01m[K/home/sindhu/sindhu_ws/src/wallavoider/src/avoider.cpp:29:25:[m[K [01;31m[Kerror: [m[K‘[01m[Kgen[m[K’ was not declared in this scope
+[1.661s]    29 |       cmd.linear.x=dist([01;31m[Kgen[m[K);
+[1.661s]       |                         [01;31m[K^~~[m[K
+[1.664s] [01m[K/home/sindhu/sindhu_ws/src/wallavoider/src/avoider.cpp:29:20:[m[K [01;31m[Kerror: [m[K‘[01m[Kdist[m[K’ was not declared in this scope
+[1.664s]    29 |       cmd.linear.x=[01;31m[Kdist[m[K(gen);
+[1.665s]       |                    [01;31m[K^~~~[m[K
+[3.897s] gmake[2]: *** [CMakeFiles/wallavoider.dir/build.make:79: CMakeFiles/wallavoider.dir/src/avoider.cpp.o] Error 1
+[3.897s] gmake[1]: *** [CMakeFiles/Makefile2:153: CMakeFiles/wallavoider.dir/all] Error 2
+[3.897s] gmake: *** [Makefile:146: all] Error 2
+[3.899s] Invoked command in '/home/sindhu/sindhu_ws/src/wallavoider/build/wallavoider' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/lyrical DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/sindhu/sindhu_ws/src/wallavoider/build/wallavoider -- -j16 -l16

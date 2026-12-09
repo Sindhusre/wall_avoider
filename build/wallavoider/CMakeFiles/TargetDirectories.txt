@@ -1,0 +1,10 @@
+/home/sindhu/sindhu_ws/src/wallavoider/build/wallavoider/CMakeFiles/uninstall.dir
+/home/sindhu/sindhu_ws/src/wallavoider/build/wallavoider/CMakeFiles/wallavoider_uninstall.dir
+/home/sindhu/sindhu_ws/src/wallavoider/build/wallavoider/CMakeFiles/wallavoider.dir
+/home/sindhu/sindhu_ws/src/wallavoider/build/wallavoider/CMakeFiles/test.dir
+/home/sindhu/sindhu_ws/src/wallavoider/build/wallavoider/CMakeFiles/edit_cache.dir
+/home/sindhu/sindhu_ws/src/wallavoider/build/wallavoider/CMakeFiles/rebuild_cache.dir
+/home/sindhu/sindhu_ws/src/wallavoider/build/wallavoider/CMakeFiles/list_install_components.dir
+/home/sindhu/sindhu_ws/src/wallavoider/build/wallavoider/CMakeFiles/install.dir
+/home/sindhu/sindhu_ws/src/wallavoider/build/wallavoider/CMakeFiles/install/local.dir
+/home/sindhu/sindhu_ws/src/wallavoider/build/wallavoider/CMakeFiles/install/strip.dir
