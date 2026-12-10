@@ -147,6 +147,7 @@ wallavoider: \
   /opt/ros/lyrical/lib/librosidl_typesupport_introspection_cpp.so \
   /opt/ros/lyrical/lib/librcpputils.so \
   /opt/ros/lyrical/lib/librosidl_runtime_c.so \
+  /usr/lib/x86_64-linux-gnu/libm.so.6 \
   /lib64/ld-linux-x86-64.so.2 \
   /opt/ros/lyrical/lib/libgeometry_msgs__rosidl_generator_c.so \
   /opt/ros/lyrical/lib/librosidl_typesupport_cpp.so \
@@ -462,6 +463,8 @@ CMakeFiles/wallavoider.dir/src/avoider.cpp.o:
 /opt/ros/lyrical/lib/librcpputils.so:
 
 /opt/ros/lyrical/lib/librosidl_runtime_c.so:
+
+/usr/lib/x86_64-linux-gnu/libm.so.6:
 
 /lib64/ld-linux-x86-64.so.2:
 

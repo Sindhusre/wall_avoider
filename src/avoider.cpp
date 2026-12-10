@@ -25,7 +25,7 @@ public:
     std::random_device random;
     std::mt19937 gen(random());
     std::uniform_int_distribution<int>dist(-2,2);
-    if (msg.x > 0.5 && msg.x < 10.8 && msg.y > 0.5 && msg.y < 10.8) {
+    if (msg.x > 1.5 && msg.x < 9.5 && msg.y > 1.5 && msg.y < 9.5) {
       auto now = std::chrono::steady_clock::now();
       if(now-before >= std::chrono::seconds(1)){
       before=now;
@@ -42,7 +42,7 @@ public:
       before=now;
       double angle=msg.theta;
       //left side o fteh wall
-      if (msg.x <= 0.5) {
+      if (msg.x <= 1.5) {
         cmd.linear.x = -1.5;
         if (angle >= 1.5708 && angle < 3.1416) {
           cmd.angular.z = -1.5708;  // 90 to 180 deg -> clockwise 90 deg/s
@@ -53,7 +53,7 @@ public:
         }
       }
       //right side of teh wall
-      else if (msg.x >= 10.8) {
+      else if (msg.x >= 9.5) {
         cmd.linear.x = -1.5;
         if (angle >= 0.0 && angle <= 1.5708) {
           cmd.angular.z = 1.5708;   // 0 to 90 deg -> anti-clockwise 90 deg/s
@@ -64,7 +64,7 @@ public:
         }
       }
       //top or bottom of teh wall
-      else if (msg.y >= 10.8 || msg.y <= 0.5) {
+      else if (msg.y >= 9.5 || msg.y <= 1.5) {
         cmd.linear.x = -1.5;
         if (angle >= 3.1416 && angle < 4.7124) {
           cmd.angular.z = -1.5708;  // 180 to 270 deg -> clockwise 90 deg/s
